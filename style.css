@@ -1,0 +1,248 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+p{
+    font-size: 30px;
+}
+
+
+img{
+
+    height: 200px;
+    width: 200px;
+}
+
+
+.first_img_rabbi img{
+
+    height: 400px;
+    width: 600px;
+}
+.second_img_rabbi img{
+    height: 500px;
+    width: 500px;
+}
+.third_img_rabbi img{
+    height: 500px;
+    width: 500px;
+}
+.fourth_img_rabbi img{
+     height: 500px;
+     width: 500px;
+}
+.fifth_img_rabbi img{
+    height: 500px;
+    width: 500px;
+}
+.sixth_img_rabbi img{
+    height: 500px;
+    width: 500px;
+}
+
+ul{
+    text-align: center;
+}
+
+ul li{
+
+    display: list-item;
+    margin-left: 30px;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+
+ul li a{
+
+    display: inline-block;
+}
+
+
+
+ul li a{
+
+    text-decoration: none;
+    color: #000;
+}
+
+
+#header-part ul li{
+
+    display: inline-block;
+}
+
+
+
+#header-part{
+
+    background: rgb(189, 189, 216);
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+
+.company span{
+
+    font-size: 5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: red;
+    margin-left: 24rem;
+
+
+}
+
+
+.company{
+
+    font-size: 3rem;
+    margin-bottom: 1rem; 
+
+}
+
+.beauty{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 24.2rem;
+    font-size: 2.3rem;
+}
+
+.welcome{
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 2rem;
+    width: 70%;
+    margin-left: 16rem;
+    font-size: 1.2rem;
+    line-height: 2rem;
+}
+
+
+.company-part-start{
+
+
+    margin-left: 30rem;
+}
+
+
+.first_img_rabbi{
+
+    margin-top: 6rem;
+    margin-bottom: 4rem;
+    margin-left: 7rem;
+}
+
+.first_img_rabbi img{
+
+    height: 19rem;
+    width: 25rem;
+}
+
+
+.discount{
+
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 5rem;
+    font-size: 3rem;
+    color: red;
+}
+
+.all-img img{
+
+    margin: 4.5rem;
+}
+
+
+
+.all-img p{
+
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 1rem;
+}
+
+.all-img .price2{
+
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 5rem;
+    margin-top: 1rem;
+}
+
+.third_img_rabbi p{
+
+    margin-left: 2.5rem;
+}
+
+
+
+.third_img_rabbi .price{
+
+    margin-left: 3.7rem;
+    margin-top: 1rem;
+}
+
+
+
+.fourth_img_rabbi p{
+
+    margin-left: 3.7rem;
+    line-height: 3.5rem;
+}
+
+
+
+.fifth_img_rabbi p{
+
+        margin-left: 1.7rem;
+
+
+}
+
+.fifth_img_rabbi .price{
+
+        margin-left: 3.9rem;
+        margin-top: 1rem;
+
+}
+
+
+.sixth_img_rabbi p{
+    text-align: center;
+    margin-left: -25rem;
+   margin-bottom: 1rem;
+
+}
+
+
+.ornaments{
+
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(85, 109, 85);
+    font-size: 4rem;
+    margin: 3rem 0;
+    margin-top: 7rem;
+}
+
+.ornaments-part .orn-img{
+
+    width: 100%;
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    margin-left: 10px;
+}
+
+
+
+.ornaments-part{
+
+       margin-bottom: 2rem;
+
+}
